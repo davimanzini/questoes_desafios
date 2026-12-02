@@ -1,7 +1,8 @@
 #include<bits/stdc++.h>
 using namespace std;
 
-vector<int> pre(string ne) {
+vector<int> pre(string ne){
+    
     int n = ne.size();
     vector<int> pi(n, 0);
     for (int i = 1, j = 0; i < n; i++) {
@@ -28,7 +29,7 @@ int main(){
     vector<int> ans;
 
     int k = pi[papaleguas.size() - 1];
-    while(k > 0) {
+    while(k > 0){
         ans.push_back(k);
         k = pi[k - 1];
     }
